@@ -1,14 +1,14 @@
 include kmeta-linux-lmp-6.6.y.inc
 
-LINUX_VERSION ?= "6.6.87"
+LINUX_VERSION ?= "6.6.164"
 KBRANCH = "linux-v6.6.y-rt"
-SRCREV_machine = "a4080334e237c0ecb0ac4b3ecdc5ec2d8d6dbe31"
+SRCREV_machine = "df006cdfae25f1e1fed81a4b16fc99e5904ed66a"
 SRCREV_meta = "${KERNEL_META_COMMIT}"
 LINUX_KERNEL_TYPE = "preempt-rt"
 
 LIC_FILES_CHKSUM = "file://COPYING;md5=6bc538ed5bd9a7fc9398086aedcd7e46"
 
-SRC_URI = "git://github.com/foundriesio/linux.git;protocol=https;branch=${KBRANCH};name=machine; \
+SRC_URI = "git://github.com/caiotpereira/linux.git;protocol=https;branch=${KBRANCH};name=machine; \
     ${KERNEL_META_REPO};protocol=${KERNEL_META_REPO_PROTOCOL};type=kmeta;name=meta;branch=${KERNEL_META_BRANCH};destsuffix=${KMETA} \
 "
 
